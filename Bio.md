@@ -1,5 +1,10 @@
 # Zoe Baker
 
+##Contact
+
+*Email
+*Phone don't actually put this though
+
 ## Bio
 
 Short description of yourself, major, and why you chose this major.
