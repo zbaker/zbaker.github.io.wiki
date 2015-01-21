@@ -2,16 +2,17 @@
 
 ##Contact
 
-*Email
-*Phone don't actually put this though
+*Email : zcbaker@ymail.com
+*Phone : 123-456-7890
 
 ## Bio
+
 
 Short description of yourself, major, and why you chose this major.
 
 ##Education
 
-1.HS
+1. Stanwood High School
 2.College
 
 ##Experience
