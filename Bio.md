@@ -4,7 +4,7 @@
 
 * Email : zcbaker@ymail.com
 * Phone : 123-456-7890
-* LinkedIn : [put link here]
+* LinkedIn : [Profile Page](www.linkedin.com/pub/zoe-baker/90/b74/270)
 
 ---
 
