@@ -11,12 +11,27 @@ I am a Junior level student and Eastern Washington University. My major is Compu
 
 ##Education
 
-1. Stanwood High School
-2.College
+1. Stanwood High School - Graduated June 2011 
+2. Everett Community College - Graduated June 2011 Associates of Arts in Arts & Science
+3. Eastern Washington University - Expected Graduation March 2016 
+   -BS in Computer Information Systems
+   -Minor in Japanese Language Arts
+   -Minor in Computer 3D Animation
 
 ##Experience
 
 * Experience A
 * Experience B
 
+## Involvement
+
+##Technical Skills
+* Python
+* Java
+* C
+* SQL
+* Autodesk 3DS Max
+* Adobe Creative Suite
+* Microsoft Office/Office 365
+* Currently learning HTML, CSS, and C#
 
