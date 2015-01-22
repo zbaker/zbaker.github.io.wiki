@@ -28,24 +28,21 @@ I am a Junior level student and Eastern Washington University. My major is Compu
 ##Experience
 
 * EWU Bookstore, Eastern Washington University - Cheney, WA   Sep 2013 - Present
-  _Customer Service and Cashier I_
+_Customer Service and Cashier I_
    * Assist customers with information and ticket sales for campus events
    * Processed cash/credit transactions and complete daily bank deposits for the campus bookstore and university dining services.
 
 * Cabela's - Tulalip, WA   Mar 2012 - Sep 2012
-
-  _Sales Associate_
+_Sales Associate_
    * Provided customer service, maintained a clean sales floor, processed and stocked clothing.
 
 * Paperclip, Everett Community College - Everett, WA   Sep 2010 - Jun 2011
-
-  _Staff Member_
+_Staff Member_
    * Provided student services for the college, providing student and professor ID cards, faxing services, and    providing information regarding school events
    * Staff representative, assisted students with computer training and problem resolution.
 
 * Hyogo Business and Culture Center - Seattle, WA   Mar 2011 - Apr 2011
-
- _Intern_
+_Intern_
   * Member of event planning team to corporate events, coordinating promotional content and multimedia.
   * Event Staff Member, setting up booths and tables, managed sign in’s, and attendee engagement.
 Assisted in planning for the Seattle Cherry Blossom Festival and Sakura-con informational booth.
