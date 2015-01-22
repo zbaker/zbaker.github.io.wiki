@@ -4,26 +4,41 @@
 
 * Email : zcbaker@ymail.com
 * Phone : 123-456-7890
+* LinkedIn : [put link here]
+
+---
 
 ## Bio
 
 I am a Junior level student and Eastern Washington University. My major is Computer Information Systems. I also have a minor in Japanese, and one in 3D modeling and animation. I am pursuing a CIS major because I have a strong passion for technology. I would love to pursue a career in the fast moving and rewarding programming field. When I am not coding, I enjoy drawing, 3D modeling, and reading. Currently, I am looking for a summer internship so I can start getting involved in the industry. 
+
+---
 
 ##Education
 
 1. Stanwood High School - Graduated June 2011 
 2. Everett Community College - Graduated June 2011 Associates of Arts in Arts & Science
 3. Eastern Washington University - Expected Graduation March 2016 
-   -BS in Computer Information Systems
-   -Minor in Japanese Language Arts
-   -Minor in Computer 3D Animation
+   * BS in Computer Information Systems
+   * Minor in Japanese Language Arts
+   * Minor in Computer 3D Animation
+
+---
 
 ##Experience
 
 * Experience A
 * Experience B
 
+---
+
 ## Involvement
+
+###Association for Computing Machinery for Women (ACMW) Treasury Officer
+  Member of the ACMW Leadership Team, actively involved in promoting diversity in the Computer Science field.
+   - Manage club spending and assist the other officers with events
+
+---
 
 ##Technical Skills
 * Python
