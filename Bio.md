@@ -52,7 +52,7 @@ Assisted in planning for the Seattle Cherry Blossom Festival and Sakura-con info
 ## Involvement
 
 **Association for Computing Machinery for Women (ACMW) Treasury Officer**
-Member of the ACMW Leadership Team, actively involved in promoting diversity in the Computer Science field.
+  Member of the ACMW Leadership Team, actively involved in promoting diversity in the Computer Science field.
    - Manage club spending and assist the other officers with events
 
 ---
